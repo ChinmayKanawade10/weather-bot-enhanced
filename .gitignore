@@ -9,6 +9,7 @@ __pycache__/
 # Environment variables
 .env
 .env.*
+!.env.example
 
 # PyCharm project config
 .idea/
@@ -17,3 +18,6 @@ __pycache__/
 *.log
 *.tmp
 *.bak
+
+# Model weights, downloaded separately
+gemma-3-model/
